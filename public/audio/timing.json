@@ -1,0 +1,69 @@
+{
+  "totalFrames": 3195,
+  "fps": 30,
+  "scenes": [
+    {
+      "id": "scene-1",
+      "number": 1,
+      "audioFile": "/audio/scene-1.mp3",
+      "audioDurationSec": 13.368,
+      "startFrame": 0,
+      "durationFrames": 435,
+      "leadFrames": 8
+    },
+    {
+      "id": "scene-2",
+      "number": 2,
+      "audioFile": "/audio/scene-2.mp3",
+      "audioDurationSec": 16.032,
+      "startFrame": 435,
+      "durationFrames": 510,
+      "leadFrames": 8
+    },
+    {
+      "id": "scene-3",
+      "number": 3,
+      "audioFile": "/audio/scene-3.mp3",
+      "audioDurationSec": 13.44,
+      "startFrame": 945,
+      "durationFrames": 435,
+      "leadFrames": 8
+    },
+    {
+      "id": "scene-4",
+      "number": 4,
+      "audioFile": "/audio/scene-4.mp3",
+      "audioDurationSec": 16.464,
+      "startFrame": 1380,
+      "durationFrames": 525,
+      "leadFrames": 8
+    },
+    {
+      "id": "scene-5",
+      "number": 5,
+      "audioFile": "/audio/scene-5.mp3",
+      "audioDurationSec": 12.672,
+      "startFrame": 1905,
+      "durationFrames": 405,
+      "leadFrames": 8
+    },
+    {
+      "id": "scene-6",
+      "number": 6,
+      "audioFile": "/audio/scene-6.mp3",
+      "audioDurationSec": 16.104,
+      "startFrame": 2310,
+      "durationFrames": 510,
+      "leadFrames": 8
+    },
+    {
+      "id": "scene-7",
+      "number": 7,
+      "audioFile": "/audio/scene-7.mp3",
+      "audioDurationSec": 11.52,
+      "startFrame": 2820,
+      "durationFrames": 375,
+      "leadFrames": 8
+    }
+  ]
+}
